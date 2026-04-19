@@ -1,0 +1,32 @@
+name: lkcn_ui
+description: >
+  瑞幸风格 Flutter 组件库 · Luckin Coffee Style Flutter UI Kit.
+  22 个基于 Material 设计的组件，覆盖按钮、商品卡、价格、会员卡等 O2O
+  业务场景，与 npm 包 lkcn-ui（微信小程序版）双端对齐。
+version: 0.1.0
+homepage: https://github.com/qwfy5287/lkcn-ui-flutter
+repository: https://github.com/qwfy5287/lkcn-ui-flutter
+issue_tracker: https://github.com/qwfy5287/lkcn-ui-flutter/issues
+
+topics:
+  - ui
+  - components
+  - design-system
+  - luckin
+  - material
+
+environment:
+  sdk: ^3.11.3
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
